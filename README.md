@@ -52,6 +52,10 @@ This is an experimental learning tool and not for clinical, safety-critical or p
 
 The browser code contains no network requests, analytics, cloud APIs, or account features. No CSV data is transmitted by the app. No genuine user data is provided in this repository.
 
+## Join the community
+
+NeuroLab Community welcomes contributions. Anyone can fork the project, experiment independently, and submit a pull request for review. The official main branch and releases remain maintainer-reviewed. Start with the [contribution guide](CONTRIBUTING.md) or open an issue to propose an experiment or report a reproducible bug. All public contributions are in English.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). This license applies only to the contents of this standalone repository, not to the private BlueMind, NeuroCore, BLUE, IRIS or ORA implementations.
