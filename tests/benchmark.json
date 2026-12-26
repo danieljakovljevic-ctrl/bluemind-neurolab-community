@@ -1,0 +1,15 @@
+{
+  "initial": {
+    "loss": 0.7265594884017,
+    "accuracy": 0.4791666666666667
+  },
+  "end": {
+    "loss": 0.16119812179242368,
+    "accuracy": 0.9166666666666666
+  },
+  "epoch": 500,
+  "train": 192,
+  "holdout": 48,
+  "checkpointReplay": "exact match",
+  "negativeTests": "pass"
+}
